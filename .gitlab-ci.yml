@@ -1,3 +1,6 @@
+stages:
+  - lint
+
 include:
   - project: 'ci/ci-templates'
     ref: master
