@@ -3,6 +3,6 @@ phpstan:
     name: ${CI_TTRSS_IMAGE}
     pull_policy: always
   script:
-    - pwd
-    - ls
-    - ls /src
+    - cd /src/tt-rss
+    - ln -sf ${CI_PROJECT_DIR} plugins/${CI_PROJECT_NAME}
+    - php81 ./vendor/bin/phpstan analyze plugins/${CI_PROJECT_NAME}
