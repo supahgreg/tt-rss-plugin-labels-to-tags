@@ -1,4 +1,4 @@
-.lint-plugin:
+phpstan:
   image:
     name: ${CI_TTRSS_IMAGE}
     pull_policy: always
