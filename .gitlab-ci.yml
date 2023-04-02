@@ -1,0 +1,8 @@
+.lint-plugin:
+  image:
+    name: ${CI_TTRSS_IMAGE}
+    pull_policy: always
+  script:
+    - pwd
+    - ls
+    - ls /src
